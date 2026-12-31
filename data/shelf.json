@@ -1,14 +1,14 @@
 {
   "reading": {
-    "title": "The Invisible Life of Addie LaRue",
-    "author": "V.E. Schwab",
-    "status": "Chapter 24 / cozying up",
+    "title": "Book Title",
+    "author": "Author Name",
+    "status": "Chapter 1 / just started",
     "rating": "★★★★★"
   },
   "listening": {
-    "track": "Starry Night",
-    "artist": "Alexis Ffrench",
-    "mood": "dreamy piano vibes"
+    "track": "Track Name",
+    "artist": "Artist Name",
+    "mood": "your current mood"
   },
-  "little_thought": "Remember to drink some warm tea and stretch today ✿"
+  "little_thought": "Write a little reminder to yourself here ✿"
 }

@@ -1,0 +1,22 @@
+{
+  "header": "Your Name's Cozy Logbook",
+  "timezone": "Africa/Nairobi",
+  "labels": {
+    "reading": "CURRENTLY READING",
+    "listening": "ON REPEAT",
+    "stamp": "RETURN"
+  },
+  "theme": {
+    "background": ["#FFF0F5", "#FDF2F8", "#F3E8FF"],
+    "heading": "#831843",
+    "text": "#1F2937",
+    "muted": "#6B7280",
+    "accent": "#F472B6",
+    "stamp": "#9D174D",
+    "label": "#9333EA",
+    "lilac": "#A855F7",
+    "green": "#4ADE80",
+    "note": "#DCFCE7",
+    "note_text": "#166534"
+  }
+}
